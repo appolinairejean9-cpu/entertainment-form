@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h2 {
+    color: purple;
+}
+
+input, select, textarea {
+    width: 250px;
+    padding: 8px;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px;
+    border: none;
+}
